@@ -35,8 +35,7 @@ goの作業用フォルダで実行：postgresの場合
 
 `go get -u -t github.com/volatiletech/sqlboiler`
 
-`go get [github.com/volatiletech/sqlboiler/drivers/sqlboiler-psql](http://github.com/volatiletech/sqlboiler/drivers/sqlboiler-psql)`
-
+`go get github.com/volatiletech/sqlboiler/drivers/sqlboiler-psql`
 
 
 Goのパスがうまくいってないとコマンドが見つからないと出てくるので設定
